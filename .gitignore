@@ -1,0 +1,22 @@
+**/.env
+*.local
+
+# Build artifacts
+dist/
+build/
+coverage/
+.tmp/
+.temp/
+
+# Angular
+.angular/
+.angular/cache/
+*.ngsummary.json
+
+# VSCode/IDE
+.vscode/
+.idea/
+*.swp
+
+# OS/Other
+Thumbs.db
